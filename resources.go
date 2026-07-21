@@ -113,6 +113,8 @@ type Schedule struct {
 	Description          *string         `db:"description"`
 	UnifiedJobTemplateID *int64          `db:"unified_job_template_id"`
 	WorkflowTemplateID   *int64          `db:"workflow_template_id"`
+	InventorySourceID    *int64          `db:"inventory_source_id"`
+	ActorUserID          *int64          `db:"actor_user_id"`
 	RRule                string          `db:"rrule"`
 	NextRun              time.Time       `db:"next_run"`
 	Enabled              bool            `db:"enabled"`
